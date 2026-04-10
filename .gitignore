@@ -1,0 +1,13 @@
+# Build
+*.exe
+*.o
+*.obj
+
+# Logs
+*.log
+
+# Config (contains DB credentials)
+Config.txt
+
+# PDF assignments
+*.pdf
